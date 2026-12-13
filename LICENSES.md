@@ -36,3 +36,13 @@ Licence: CC BY-SA 4.0. Built by tools/build_corpus.py from:
 3. Tatoeba sentences (CC BY 2.0 FR) — https://tatoeba.org/
 
 Changes: frequencies of 1 and 2 normalised and averaged, alphabet letters only, rare forms and cut-off fragments dropped, case from the web corpus; next words from Leipzig neighbour pairs and Tatoeba sentence pairs/triples.
+
+## «Живые слова» (packs/ru_known.zip)
+
+Licence: CC BY-SA 4.0. Every word in it is found in one of these sources:
+1. RUAccent dictionary (MIT, Denis Petrov): https://huggingface.co/ruaccent/accentuator — 98 % of the words
+2. Our «Корпус» and full Russian packs (sources above, CC BY-SA 4.0) — the rest
+
+Changes: only words that the app's own list and Hunspell ru_RU do not know, chosen with the help of word lists made for
+MyTTS (words found only in those lists are left out); stress marks dropped, ё written as е, known misspellings and
+short words one letter away from a frequent word removed.

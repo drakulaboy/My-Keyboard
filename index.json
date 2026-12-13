@@ -57,6 +57,15 @@
    "file": "packs/en_corpus.zip",
    "size": 3975884,
    "sha256": "35b6a94c70746669f45544d77789b96e767eb94c06da3cb19b0f9c8ab97b810f"
+  },
+  {
+   "lang": "ru",
+   "kind": "known",
+   "name": "Живые слова: редкие и разговорные (без автозамены)",
+   "version": 1,
+   "file": "packs/ru_known.zip",
+   "size": 81259,
+   "sha256": "000e05172355f08700af13de3a73744231809d9bd36dbdf0f3c3faed11f40d23"
   }
  ]
 }
