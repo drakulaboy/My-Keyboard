@@ -62,10 +62,10 @@
    "lang": "ru",
    "kind": "known",
    "name": "Живые слова: редкие и разговорные (без автозамены)",
-   "version": 1,
+   "version": 2,
    "file": "packs/ru_known.zip",
-   "size": 81259,
-   "sha256": "000e05172355f08700af13de3a73744231809d9bd36dbdf0f3c3faed11f40d23"
+   "size": 113747,
+   "sha256": "c10157257b14aac1982ad3cde8a39f93bf286caa94f67ef0fe09471299d0849e"
   }
  ]
 }

@@ -67,7 +67,7 @@ and Tatoeba sentences. They are not mixed into the full dictionary. In the app, 
 
 ## «Живые слова» (words that are not corrected)
 
-`packs/ru_known.zip`, version 1, app 1.9.9.427 or newer: 19 974 rare and colloquial Russian words. The app does not
+`packs/ru_known.zip`, version 2, app 1.9.9.427 or newer: 29 923 rare and colloquial Russian words. The app does not
 autocorrect them or mark them red, and never suggests them. In the app: the Russian language card → «🗣 Живые слова».
 Do not install this file in an older version of the app: it would replace the full dictionary there.
 Format: `pack.json` with `"kind": "known"` and `known.txt`, one word per line (е for ё).

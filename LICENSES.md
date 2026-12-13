@@ -39,10 +39,10 @@ Changes: frequencies of 1 and 2 normalised and averaged, alphabet letters only, 
 
 ## «Живые слова» (packs/ru_known.zip)
 
-Licence: CC BY-SA 4.0. Every word in it is found in one of these sources:
-1. RUAccent dictionary (MIT, Denis Petrov): https://huggingface.co/ruaccent/accentuator — 98 % of the words
-2. Our «Корпус» and full Russian packs (sources above, CC BY-SA 4.0) — the rest
+Licence: CC BY-SA 4.0. Sources:
+1. RUAccent dictionary (MIT, Denis Petrov): https://huggingface.co/ruaccent/accentuator — about two thirds of the words
+2. Dmitry (Дмитрий), pronunciation dictionary `Dmitry_261122.lexx` — the rest (since version 2); words only, without the
+   pronunciation, used with the author's permission (2026-12-13)
 
-Changes: only words that the app's own list and Hunspell ru_RU do not know, chosen with the help of word lists made for
-MyTTS (words found only in those lists are left out); stress marks dropped, ё written as е, known misspellings and
+Changes: only words that the app's own list and Hunspell ru_RU do not know, stress marks dropped, ё written as е, known misspellings and
 short words one letter away from a frequent word removed.
