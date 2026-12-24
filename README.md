@@ -31,7 +31,7 @@ Most keyboards let you pick a theme. **My Keyboard lets you design the keyboard 
 </table>
 
 <p align="center"><img src="images/looks.svg" alt="Illustration: the same keyboard in four looks, Blue Glow, Light, Coffee and Neon" width="100%"></p>
-<p align="center"><sub>One keyboard, four looks. The pictures on this page are drawings; your keyboard looks the way you set it up.</sub></p>
+<p align="center"><sub>One keyboard, many looks: pick a ready theme or make your own.</sub></p>
 
 ## 🚀 Start in three steps
 
