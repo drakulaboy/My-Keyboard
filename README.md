@@ -13,6 +13,8 @@
 
 <h3 align="center"><a href="https://github.com/drakulaboy/My-Keyboard/releases/latest">⬇ Download the latest APK</a></h3>
 
+<p align="center">📖 <b>The complete guide:</b> <a href="GUIDE.md">English</a> · <a href="GUIDE.ru.md">Русский</a> · <a href="GUIDE.ro.md">Română</a></p>
+
 Most keyboards let you pick a theme. **My Keyboard lets you design the keyboard itself:** every key, layer, row, colour, gesture and panel, in a visual editor where you see the result at once.
 
 <table>
@@ -101,7 +103,7 @@ Later versions: **🔄 Check for update** in the app settings. A new version is 
 - Take text from a picture, write by hand, open a calculator and a currency converter over the keys
 </details>
 
-The full guide is inside the app: **📖 Help**, in English, Russian and Romanian.
+📖 Everything in detail: the guide in [English](GUIDE.md), [Russian](GUIDE.ru.md) and [Romanian](GUIDE.ro.md). It is inside the app too: **📖 Help**.
 
 ## 🔒 Privacy
 
