@@ -1010,7 +1010,7 @@ Not carried over yet: key lighting while typing, the touch bloom, board effects,
 
 - **Theme list as a grid:** more than 8 themes — two columns by themselves.
 
-- **🎨 Theme from scratch:** Themes → «🎨 Create a theme from scratch». Background (colour, gradient, picture, moving gradient), keys (colour, gradient, shape, border, glow, shadow), colours of function keys apart, theme name; a live preview on top. It is saved in «My themes».
+- **🎨 Theme from scratch:** Themes → «🎨 New theme»; to change the present one: «✎ Edit the current theme», or hold a theme in “My themes”. Background (colour, gradient, picture, moving gradient), keys (colour, gradient, shape, border, glow, shadow), colours of function keys apart, theme name; a live preview on top. It is saved in «My themes».
 
 - **Ready themes of WM Keyboard and Expressive:** there → «Start with» → «WM: …» (26 themes) or «Expressive: …» (7 skins). The 📂 button opens `.wmtheme.json` files, Expressive skins `.json` and our own `.mktheme.json`.
 

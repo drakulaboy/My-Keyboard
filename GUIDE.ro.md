@@ -1003,7 +1003,7 @@ Temele WM Keyboard (.wmtheme.json) se desenează acum cum le desenează WM Keybo
 
 - **Lista de teme ca grilă:** peste 8 teme — două coloane singure.
 
-- **🎨 Temă de la zero:** Teme → «🎨 Creează o temă de la zero». Fundal (culoare, gradient, imagine, gradient în mișcare), taste (culoare, gradient, formă, contur, strălucire, umbră), culorile tastelor de serviciu separat, numele temei; sus — previzualizare în timp real. Se salvează în «Temele mele».
+- **🎨 Temă de la zero:** Teme → «🎨 Temă nouă»; pentru cea actuală: «✎ Modifică tema curentă» sau apăsare lungă pe o temă din „Temele mele”. Fundal (culoare, gradient, imagine, gradient în mișcare), taste (culoare, gradient, formă, contur, strălucire, umbră), culorile tastelor de serviciu separat, numele temei; sus — previzualizare în timp real. Se salvează în «Temele mele».
 
 - **Teme gata din WM Keyboard și Expressive:** acolo → «Începe cu» → «WM: …» (26 de teme) sau «Expressive: …» (7 skinuri). Butonul 📂 deschide fișiere `.wmtheme.json`, skinuri Expressive `.json` și propriile `.mktheme.json`.
 
